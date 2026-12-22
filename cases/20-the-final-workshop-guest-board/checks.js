@@ -1,0 +1,2 @@
+submit('#rsvp');type('#guest',' MAYA ');submit('#rsvp');check('Case-insensitive duplicate does not claim a seat',document.querySelector('#guests').children.length===1);check('Duplicate has useful feedback',text('#rsvpError').includes('already'));
+type('#guest','Jo');submit('#rsvp');type('#guest','Lin');submit('#rsvp');type('#guest','Ari');submit('#rsvp');check('Capacity never exceeds three',document.querySelector('#guests').children.length===3&&text('#seats')==='0 seats available');check('Full board explains rejection',text('#rsvpError').includes('full'));

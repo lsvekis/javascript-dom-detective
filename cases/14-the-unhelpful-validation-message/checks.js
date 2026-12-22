@@ -1,0 +1,2 @@
+type('#email','broken');submit('#signup');check('Invalid email is marked',document.querySelector('#email').getAttribute('aria-invalid')==='true');check('Focus identifies the field needing repair',document.activeElement===document.querySelector('#email'));check('Error text is available',text('#emailError').includes('jo@example.com'));
+type('#email','jo@example.com');submit('#signup');check('Repair clears the field error',document.querySelector('#email').getAttribute('aria-invalid')==='false'&&text('#emailError')==='');

@@ -1,0 +1,1 @@
+click('[data-souvenir="map"]');click('[data-souvenir="map"]');check('Repeated collection remains unique',text('#souvenirs')==='1 unique souvenirs');click('[data-souvenir="badge"]');check('Different IDs count separately',text('#souvenirs')==='2 unique souvenirs');check('Rendered list matches unique state',document.querySelector('#collection').children.length===2);

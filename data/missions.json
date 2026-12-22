@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "slug": "01-the-silent-launch-button",
+    "title": "The silent launch button",
+    "skill": "querySelector, click events and textContent",
+    "story": "The station\u2019s launch button clicks, but the announcement never changes. Connect the action to its visible message."
+  },
+  {
+    "id": 2,
+    "slug": "02-the-stuck-star-counter",
+    "title": "The stuck star counter",
+    "skill": "let, numeric state and repeated events",
+    "story": "The observatory records one star forever. Make every click count."
+  },
+  {
+    "id": 3,
+    "slug": "03-the-disappearing-form",
+    "title": "The disappearing form",
+    "skill": "submit, preventDefault and form values",
+    "story": "A greeting form tries to navigate away after submission. Handle the event as an app action."
+  },
+  {
+    "id": 4,
+    "slug": "04-the-late-live-preview",
+    "title": "The late live preview",
+    "skill": "input events and string transformations",
+    "story": "The poster desk should update while a visitor types, not wait for the field to lose focus."
+  },
+  {
+    "id": 5,
+    "slug": "05-the-one-way-night-switch",
+    "title": "The one-way night switch",
+    "skill": "classList.toggle and synchronized state",
+    "story": "The reading room turns dark once and can never return to daylight."
+  },
+  {
+    "id": 6,
+    "slug": "06-the-negative-character-budget",
+    "title": "The negative character budget",
+    "skill": "length, Math.max and boundary tests",
+    "story": "The postcard desk should report remaining space without showing a negative allowance."
+  },
+  {
+    "id": 7,
+    "slug": "07-the-case-sensitive-creature-search",
+    "title": "The case-sensitive creature search",
+    "skill": "filtering DOM cards and normalization",
+    "story": "A search for CAT should find Cat. Fix the creature archive\u2019s comparison."
+  },
+  {
+    "id": 8,
+    "slug": "08-the-nested-icon-trap",
+    "title": "The nested icon trap",
+    "skill": "event bubbling and closest",
+    "story": "Clicking a task\u2019s word works, but its star icon does nothing. Repair the delegated listener."
+  },
+  {
+    "id": 9,
+    "slug": "09-the-reversed-reveal-switch",
+    "title": "The reversed reveal switch",
+    "skill": "checkbox.checked and element properties",
+    "story": "A fictional access-code demo reveals text when unchecked. Align its behavior with its label."
+  },
+  {
+    "id": 10,
+    "slug": "10-the-below-zero-supply-crate",
+    "title": "The below-zero supply crate",
+    "skill": "state invariants and shared rendering",
+    "story": "Removing a supply should never produce a negative quantity."
+  },
+  {
+    "id": 11,
+    "slug": "11-the-misleading-accordion",
+    "title": "The misleading accordion",
+    "skill": "hidden, aria-expanded and one state",
+    "story": "The clue drawer looks open while assistive technology is told it is closed. Synchronize both views of state."
+  },
+  {
+    "id": 12,
+    "slug": "12-the-keyboard-tab-detour",
+    "title": "The keyboard tab detour",
+    "skill": "keyboard events, wrapping and focus",
+    "story": "The map tabs support a mouse, but ArrowLeft from the first tab gets lost."
+  },
+  {
+    "id": 13,
+    "slug": "13-the-vanishing-dialog-focus",
+    "title": "The vanishing dialog focus",
+    "skill": "showModal, close and focus restoration",
+    "story": "The confirmation closes, but keyboard focus is left without a useful destination. Return it to the launcher."
+  },
+  {
+    "id": 14,
+    "slug": "14-the-unhelpful-validation-message",
+    "title": "The unhelpful validation message",
+    "skill": "field errors, aria-invalid and focus",
+    "story": "A signup form reports an error but points at the wrong field. Make the next action obvious."
+  },
+  {
+    "id": 15,
+    "slug": "15-the-comment-that-became-markup",
+    "title": "The comment that became markup",
+    "skill": "safe DOM insertion and text boundaries",
+    "story": "A comment preview treats typed markup as page structure. Keep a visitor\u2019s words as text."
+  },
+  {
+    "id": 16,
+    "slug": "16-the-task-list-that-lost-its-controls",
+    "title": "The task list that lost its controls",
+    "skill": "createElement and event delegation",
+    "story": "New packing tasks appear, but the remove control works only when its outer edge is clicked."
+  },
+  {
+    "id": 17,
+    "slug": "17-the-duplicate-souvenir-collection",
+    "title": "The duplicate souvenir collection",
+    "skill": "Set, identity and rendered state",
+    "story": "Collecting the same souvenir twice should not increase the unique collection count."
+  },
+  {
+    "id": 18,
+    "slug": "18-the-undo-button-with-no-memory",
+    "title": "The undo button with no memory",
+    "skill": "arrays, snapshots and undo history",
+    "story": "The field notebook needs to remember the previous draft before replacing it."
+  },
+  {
+    "id": 19,
+    "slug": "19-the-string-sorted-price-shelf",
+    "title": "The string-sorted price shelf",
+    "skill": "dataset strings and numeric comparisons",
+    "story": "The gift shelf sorts 100 before 20. Compare numeric prices while preserving the actual cards."
+  },
+  {
+    "id": 20,
+    "slug": "20-the-final-workshop-guest-board",
+    "title": "The final workshop guest board",
+    "skill": "composition, duplicate guards and safe rendering",
+    "story": "Combine forms, normalized identity and safe DOM updates in a useful local guest board. Prevent a repeated name from claiming two seats."
+  }
+]

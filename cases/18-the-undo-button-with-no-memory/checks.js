@@ -1,0 +1,1 @@
+click('#saveDraft');type('#draft','Second discovery');click('#saveDraft');click('#undo');check('Undo restores the previous snapshot',text('#savedDraft')==='First discovery');click('#undo');check('Another undo restores the initial state',text('#savedDraft')==='Blank notebook');click('#undo');check('Empty history is handled',text('#savedDraft')==='Blank notebook');
